@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Affuros Lock</title>
+<link rel="stylesheet" href="panel.css">
+<main>
+<header><img src="lock.svg" width="32" height="32" alt="">Affuros Lock</header>
+<h1>Loading…</h1>
+<p id="hint"></p>
+<form hidden autocomplete="off">
+<label>Recovery password<input name="password" type="password" required maxlength="256" autocomplete="off"></label>
+<label>Confirm recovery password<input name="again" type="password" required maxlength="256" autocomplete="off"></label>
+<label>Six-digit PIN<input name="pin" type="password" required pattern="[0-9]{6}" inputmode="numeric" maxlength="6" autocomplete="off"></label>
+<label>Confirm PIN<input name="repeatPin" type="password" required pattern="[0-9]{6}" inputmode="numeric" maxlength="6" autocomplete="off"></label>
+<p role="alert" id="error"></p>
+<button id="submit">Unlock</button>
+</form>
+<button id="unselect" hidden>Stop locking this tab on switch</button>
+<button id="change" hidden>Reset PIN</button>
+<button id="settings" hidden>Lock settings</button>
+<footer aria-label="Themes"><button data-theme="vesper">Vesper</button><button data-theme="rose">Bloodrose</button><button data-theme="ivory">Ivory</button></footer>
+</main>
+<script src="themes.js"></script>
+<script src="panel.js"></script>
+</html>

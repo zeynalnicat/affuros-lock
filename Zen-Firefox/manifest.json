@@ -1,0 +1,73 @@
+{
+  "manifest_version": 2,
+  "name": "Affuros Lock",
+  "version": "1.7.1",
+  "description": "Cover selected websites or tabs with a six-digit PIN. Lock on demand, on tab switch or after a delay.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "affuros-lock-7cf48e31@zen-tools.invalid",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "permissions": [
+    "storage",
+    "sessions",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "icons": {
+    "48": "lock.svg",
+    "96": "lock.svg"
+  },
+  "browser_action": {
+    "default_title": "Affuros Lock",
+    "default_icon": "lock.svg",
+    "default_popup": "panel.html"
+  },
+  "commands": {
+    "lock-tab": {
+      "suggested_key": {
+        "default": "Alt+L",
+        "mac": "Alt+L"
+      },
+      "description": "Lock the website or tab according to your settings"
+    },
+    "stop-locking": {
+      "suggested_key": {
+        "default": "Alt+U",
+        "mac": "Alt+U"
+      },
+      "description": "Stop locking this website or tab"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "themes.js",
+        "cover.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    "pin.html"
+  ],
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  }
+}

@@ -1,0 +1,7 @@
+body{margin:0;color:var(--af-ink);text-align:center;font:15px/1.4 system-ui}
+input,button{display:block;width:calc(100% - 8px);box-sizing:border-box;border-radius:11px;margin:9px auto;padding:9px;font:inherit;border:1px solid var(--af-accent)}
+input{font:21px monospace;text-align:center;letter-spacing:16px;padding-left:25px;background:var(--af-bg);color:var(--af-ink)}
+:focus-visible{outline:2px solid var(--af-accent);outline-offset:2px}
+button{background:var(--af-accent);color:var(--af-on);font-weight:650;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+div{font-size:13px;color:var(--af-accent)}

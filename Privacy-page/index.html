@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Affuros Lock for Chrome</title>
+<meta name="description" content="How Affuros Lock for Chrome handles PINs, recovery passwords and tab selections on your device.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;color:#efeaf8;background:radial-gradient(ellipse at 70% 0,#271d3a,transparent 46rem),#100e19;font:1.06rem/1.68 system-ui}
+main{max-width:47rem;margin:auto;padding:clamp(1.4rem,6vw,4rem) 1.5rem}
+header{display:flex;align-items:center;gap:.8rem;font:600 .91rem Georgia,serif;text-transform:uppercase;letter-spacing:.15em;color:#d4baff}
+h1,h2{font:normal 1.8rem/1.16 Georgia,serif;letter-spacing:-.02em;margin:2rem 0 .65rem}
+h1{font-size:clamp(3rem,9vw,5rem);margin-top:3.4rem}
+p{color:#d1cadf;margin:.2rem 0 1rem}
+strong{color:#f7f2ff}
+small{color:#bda8d6;font-size:.92rem}
+section{border-top:1px solid #473955;margin-top:2rem}
+.lead{font-size:1.26rem;line-height:1.55;margin-top:1.8rem}
+footer{border-top:1px solid #473955;margin:2rem 0;padding-top:1.2rem}
+</style>
+<main>
+<header><img alt="" width="44" height="44" src="icon.png">Affuros Lock</header>
+<h1>Privacy policy</h1>
+<small>Chrome extension · Updated December 30, 2026</small>
+<p class="lead">Affuros Lock keeps your settings and tab choices in your Chrome profile. The extension sends no data to the developer, advertisers or other third parties.</p>
+<section>
+<h2>What stays on your device</h2>
+<p><strong>PIN and recovery password.</strong> The extension checks them locally using salted PBKDF2 hashes. It saves the hashes and salts, failed attempt count and retry time. It does not save readable copies of your PIN or password.</p>
+<p><strong>Preferences.</strong> Chrome’s local extension storage holds your theme, lock mode and delay. Session storage tracks tab and window IDs, active locks and timer deadlines so the extension can resume after its background process pauses.</p>
+<p><strong>Selected websites.</strong> To cover a website in new tabs, Affuros Lock compares a salted fingerprint of the current hostname with the fingerprints of websites you protected. It saves protected fingerprints locally until you remove protection or change modes. Session storage holds a random page identifier and a hostname fingerprint for open tabs in this mode. The website rule ignores paths, queries and ports. It applies to the exact hostname, including its subdomain.</p>
+<p><strong>Restored tabs.</strong> To recognize locked tabs, selected tabs and exceptions after a restart or re-enabling the extension, the extension compares web addresses locally. It saves a salted fingerprint of each locked, marked or excluded address along with its lock and selection state, tab position and pinned status. It does not save readable URLs, page titles or page contents. Matching can be imperfect if addresses or positions change, especially when several tabs have the same address.</p>
+</section>
+<section>
+<h2>Why Chrome asks for access</h2>
+<p>Access to HTTP and HTTPS pages lets the extension display a cover and PIN form on supported sites, respond to shortcuts and recognize restored tabs. The scripting permission lets Affuros Lock restore its PIN cover on pages already open when the extension starts. Chrome alarms let it manage delayed locks. Affuros Lock does not collect page text, inspect website form entries or use analytics.</p>
+<h2>How to clear your data</h2>
+<p>Use Option + U on Mac or Alt + U on other platforms to stop locking a tab or, in Selected websites mode, remove the website rule. In All tabs mode, this creates an exception. Changing lock modes clears saved selections and exceptions. If you close an entire window, Chrome may retain fingerprints for the next session restore. Settings and credential hashes remain until replaced or removed. To clear all extension data, remove Affuros Lock from Chrome’s Extensions page. If your browser is managed and removal is restricted, contact your administrator.</p>
+<h2>Limits of the cover</h2>
+<p>The cover is for visual privacy. It does not encrypt tabs, stop audio or protect against someone who can control Chrome. Use your operating system’s screen lock when you leave your device.</p>
+</section>
+<footer><small>For questions, use the developer contact on the Affuros Lock Chrome Web Store listing once available.</small></footer>
+</main>
+</html>

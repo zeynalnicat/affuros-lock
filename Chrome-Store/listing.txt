@@ -1,0 +1,36 @@
+Affuros Lock
+Category: Privacy & Security
+Language: English
+Privacy policy: https://affuros-lock-privacy.wisetangerine32.chatgpt.site
+
+Description
+
+Keep a web page out of view while sharing your screen or switching tabs. Press Option + L on Mac or Alt + L on Windows and Linux to cover the current tab. Enter your six-digit PIN to reveal it again.
+
+Choose how to lock tabs
+• Selected websites (default) — protect the exact hostname across tabs and restarts. Every new visit and reload requires a PIN. Option + U or Alt + U removes the website rule.
+• Manual only — lock the current tab on demand.
+• Selected tabs — mark individual tabs with Option + L or Alt + L. They lock again when you switch away.
+• All tabs — lock every supported web tab you leave.
+
+Choose immediate locking or a delay from 10 seconds to one hour. Returning before the deadline cancels that tab’s timer. To stop automatic locking for the current tab, press Option + U or Alt + U. If it’s locked, enter your PIN once to confirm.
+
+Set up a recovery password of at least 12 characters in case you forget the PIN. Choose Vesper, Bloodrose or Ivory in the toolbar popup.
+
+Chrome profile matching
+When Chrome restores your session, Affuros Lock tries to recognize marked tabs and exceptions using local, salted address fingerprints and tab positions. Duplicate pages, changed addresses or a different window layout may affect matching. Check restored tabs before sharing your screen.
+
+Privacy and limitations
+The extension needs website access to display the cover and match restored tabs. It keeps all data local. The cover is for visual privacy. It does not encrypt tabs, conceal titles or stop audio. Restricted pages such as chrome:// settings are excluded. Someone who controls the browser can disable the cover.
+
+Single purpose
+Provide a local PIN-protected visual cover for web tabs.
+
+Permission justifications
+storage — Keep salted credential hashes, failed attempt limits, theme, lock preferences and local tab markers and website fingerprints. Retain the active lock state across service worker suspension.
+alarms — Wake the service worker for delayed tab locks and remove stale restore records.
+HTTP and HTTPS site access — Show the cover and PIN frame on supported web pages. Match protected hostnames and compare locally hashed addresses of selected tabs and exceptions at browser startup.
+Remote code — None.
+
+Testing
+No account required. Choose a six-digit test PIN and a recovery password of at least 12 characters. Set Selected tabs in Lock settings. On a normal HTTPS site press Alt + L, or Option + L on Mac. Unlock, switch tabs and return. Confirm the PIN form appears again. Press Alt + U or Option + U and enter the PIN to remove the mark.

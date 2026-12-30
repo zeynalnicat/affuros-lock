@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Lock settings · Affuros Lock</title>
+<link rel="stylesheet" href="panel.css">
+<main>
+<header><img src="lock.svg" width="32" height="32" alt="">Affuros Lock</header>
+<h1>Lock settings</h1>
+<p>Alt + L (Option + L on Mac) locks the website or tab you choose below.</p>
+<form hidden autocomplete="off">
+<label>Lock mode
+<select id="scope">
+<option value="sites">Selected websites</option>
+<option value="manual">Manual only</option>
+<option value="selected">Selected tabs (switch)</option>
+<option value="all">All tabs (switch)</option>
+</select></label>
+<label id="when">When I switch away
+<select id="delay">
+<option value="0">Lock immediately</option>
+<option value="10">After 10 seconds</option>
+<option value="30">After 30 seconds</option>
+<option value="60">After 1 minute</option>
+<option value="120">After 2 minutes</option>
+<option value="300">After 5 minutes</option>
+<option value="600">After 10 minutes</option>
+<option value="900">After 15 minutes</option>
+<option value="1800">After 30 minutes</option>
+<option value="3600">After 1 hour</option>
+</select></label>
+<p id="help"></p>
+<label>Confirm with your PIN<input id="pin" type="password" required pattern="[0-9]{6}" inputmode="numeric" maxlength="6" autocomplete="off"></label>
+<button>Save settings</button>
+</form>
+<p role="status" id="status"></p>
+<p>When Affuros Lock starts again, protected websites require a PIN. Disabling the extension suspends protection. Blocking removal requires a browser administrator policy.</p>
+</main>
+<script src="themes.js"></script>
+<script src="settings.js"></script>
+</html>
